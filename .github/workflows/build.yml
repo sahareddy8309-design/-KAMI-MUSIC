@@ -1,6 +1,4 @@
 
-- name: Build APK
-  run: gradle -Pandroid.useAndroidX=true -Pandroid.enableJetifier=true assembleDebug
 
 name: KAMI MUSIC APK Builder
 
@@ -29,8 +27,7 @@ jobs:
         with:
           gradle-version: '8.9'
 
-      - name: Build APK
-        run: gradle assembleDebug
+      run: gradle -Pandroid.useAndroidX=true -Pandroid.enableJetifier=true assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
