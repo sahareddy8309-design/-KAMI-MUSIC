@@ -1,4 +1,7 @@
 
+- name: Build APK
+  run: gradle -Pandroid.useAndroidX=true -Pandroid.enableJetifier=true assembleDebug
+
 name: KAMI MUSIC APK Builder
 
 on:
